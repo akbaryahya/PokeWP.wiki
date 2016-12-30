@@ -1,4 +1,4 @@
-# How?
+# How to Use NEW API?
 * Open PokeBOT
 * GO Tab Setting -> API -> PokeHash
 * Checklist "Enable" and enter you key
