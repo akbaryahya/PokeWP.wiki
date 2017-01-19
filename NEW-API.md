@@ -12,10 +12,14 @@ main POGO reverse engineers from "Bossland GmbH" company that were taking care c
 Yes, but not this time, I will return tell you soon
 
 ## How do I get KEY PokeHash?
-Please buy here:
 * [HashBuddy 150 RPM for 3.95€](https://honorbuddy.myshopify.com/cart/28879324818:1?attributes%5BresellerId%5D=99)
 * [HashBuddy 500 RPM for 13.95€](https://honorbuddy.myshopify.com/cart/28879339666:1?attributes%5BresellerId%5D=99)
 * [HashBuddy 1000 RPM for 19.95€](https://honorbuddy.myshopify.com/cart/28879349714:1?attributes%5BresellerId%5D=99)
+
+## What happens if force updates happen?
+As usual you get your keys extended with the exact amount of days you loose while our hashing service has a downtime.
+
+More info: https://discord.pogodev.org
 
 ## Calculation
 > MapRequestsPerMinute = 6
