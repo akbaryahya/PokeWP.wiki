@@ -17,7 +17,7 @@ Yes, but not this time, I will return tell you soon
 * [HashBuddy 1000 RPM for 19.95€](https://honorbuddy.myshopify.com/cart/28879349714:1?attributes%5BresellerId%5D=99)
 
 ## What happens if force updates happen?
-As usual you get your keys extended with the exact amount of days you loose while our hashing service has a downtime.
+As usual you get your keys extended with exact amount of days you loose while hashing service has downtime.
 
 More info: https://discord.pogodev.org
 
