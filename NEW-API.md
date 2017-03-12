@@ -8,8 +8,8 @@
 No, you have to pay, why?
 main POGO reverse engineers from "Bossland GmbH" company that were taking care cracking API decided to no longer release it for free, and now they run paid hashing service for map scanners & bots and they divided it into packages based on an RPM (Requests per Minute) model, and users now will have to purchase one keys they offer and each lasts for one month, for pokebot you just need to buy basic 150 RPM key for now and you will be able to run full speed 2-3 separate instances max per each 150 RPM key, if you want to run more instances buy another key for other 2-3 accounts or a bigger package.
 
-## How about VIP(Donate) users, can get free?
-Yes, but not this time, I will return tell you soon
+## Can get trial key free?
+Yes (just do not fill key), I will try to keep giving you for free, but it may be very slow because my server ugly
 
 ## How do I get KEY PokeHash?
 * [HashBuddy 150 RPM for 3.95€](https://honorbuddy.myshopify.com/cart/28879324818:1?attributes%5BresellerId%5D=99)
