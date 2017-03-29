@@ -1,11 +1,11 @@
-# How to Use NEW API?
+# How to Enter Key PokeHash
 * Open PokeBOT
 * GO Tab Setting -> API -> PokeHash
-* Checklist "Enable" and enter you key
+* Checklist "Enable" and enter you key (don't enter If you wish use free)
 * GO BACK HOME AND PRESS "START"
 
 ## Can get key free?
-Yes (just do not fill key), I will try to keep giving you for free, but it may be very slow because my server ugly and We can not guarantee if always free, because we have to pay 80 $ per month (which makes me crazy) to pay server to make pokehash free.
+Yes, I will try to keep giving you for free, but it may be very slow because my server ugly and We can not guarantee if always free, because we have to pay 80 $ per month (which makes me crazy) to pay server to make pokehash free.
 
 ## But why must paid?
 main POGO reverse engineers from "Bossland GmbH" company that were taking care cracking API decided to no longer release it for free, and now they run paid hashing service for map scanners & bots and they divided it into packages based on an RPM (Requests per Minute) model, and users now will have to purchase one keys they offer and each lasts for one month, for pokebot you just need to buy basic 150 RPM key for now and you will be able to run full speed 2-3 separate instances max per each 150 RPM key, if you want to run more instances buy another key for other 2-3 accounts or a bigger package.
