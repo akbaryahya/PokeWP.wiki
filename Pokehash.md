@@ -10,11 +10,13 @@ Yes, I will try to keep giving you for free, but it may be very slow because my 
 ## But why must paid?
 main POGO reverse engineers from "Bossland GmbH" company that were taking care cracking API decided to no longer release it for free, and now they run paid hashing service for map scanners & bots and they divided it into packages based on an RPM (Requests per Minute) model, and users now will have to purchase one keys they offer and each lasts for one month, for pokebot you just need to buy basic 150 RPM key for now and you will be able to run full speed 2-3 separate instances max per each 150 RPM key, if you want to run more instances buy another key for other 2-3 accounts or a bigger package.
 
-## Buy KEY PokeHash?
-* [HashBuddy 150 RPM for 3.95€](https://honorbuddy.myshopify.com/cart/28879324818:1?attributes%5BresellerId%5D=99)
-* [HashBuddy 500 RPM for 13.95€](https://honorbuddy.myshopify.com/cart/28879339666:1?attributes%5BresellerId%5D=99)
-* [HashBuddy 1000 RPM for 19.95€](https://honorbuddy.myshopify.com/cart/28879349714:1?attributes%5BresellerId%5D=99)
+## Buy Key PokeHash
+* [150 RPM for 3.95€](https://honorbuddy.myshopify.com/cart/28879324818:1?attributes%5BresellerId%5D=99)
+* [500 RPM for 13.95€](https://honorbuddy.myshopify.com/cart/28879339666:1?attributes%5BresellerId%5D=99)
+* [1000 RPM for 19.95€](https://honorbuddy.myshopify.com/cart/28879349714:1?attributes%5BresellerId%5D=99)
+
 Buyers from Indonesia, please buy here:
+
 https://p-store.net/akun/1664/Key-Pokehash-(150RPM30DAY)
 
 ## What happens if force updates happen?
