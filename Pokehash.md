@@ -14,10 +14,8 @@ main POGO reverse engineers from "Bossland GmbH" company that were taking care c
 * [HashBuddy 150 RPM for 3.95€](https://honorbuddy.myshopify.com/cart/28879324818:1?attributes%5BresellerId%5D=99)
 * [HashBuddy 500 RPM for 13.95€](https://honorbuddy.myshopify.com/cart/28879339666:1?attributes%5BresellerId%5D=99)
 * [HashBuddy 1000 RPM for 19.95€](https://honorbuddy.myshopify.com/cart/28879349714:1?attributes%5BresellerId%5D=99)
-
-Note: This is third party service, support payments issue must contact with support@thebuddyforum.com not me (admin pokebot).
-
-Note: If you are from Indonesia contact me to buy pokehash siakbary@hotmail.com
+Buyers from Indonesia, please buy here:
+https://p-store.net/akun/1664/Key-Pokehash-(150RPM30DAY)
 
 ## What happens if force updates happen?
 As usual you get your keys extended with exact amount of days you loose while hashing service has downtime.
