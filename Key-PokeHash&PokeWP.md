@@ -13,7 +13,6 @@
 * [150 RPM for 3.95€](https://honorbuddy.myshopify.com/cart/28879324818:1?ref=siakbary)
 * [500 RPM for 13.95€](https://honorbuddy.myshopify.com/cart/28879339666:1?ref=siakbary)
 * [1000 RPM for 19.95€](https://honorbuddy.myshopify.com/cart/28879349714:1?ref=siakbary)
-* [150 RPM for 60k IDR] (https://p-store.net/akun/1664/Key-Pokehash-(150RPM30DAY))
 
 ## Buy Key PokeWP
 * not yet available
