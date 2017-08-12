@@ -1,6 +1,6 @@
 Before Installing make sure NET 4.7 is installed,If not follow below
 # Windows 7
-* Download/install [Update SP1 X32BIT](http://go.microsoft.com/fwlink/?LinkId=848159) OR [Update SP1 X64BIT](http://go.microsoft.com/fwlink/?LinkId=848158)
+* Download/install [Update SP1 X32BIT](http://go.microsoft.com/fwlink/?LinkId=848159) OR [Update SP1 X64BIT](http://go.microsoft.com/fwlink/?LinkId=848158) OR [KB4019265](http://www.catalog.update.microsoft.com/Search.aspx?q=KB4019265)
 * Download/install [NET 4.7 x64/32bit](https://www.microsoft.com/en-us/download/confirmation.aspx?id=55167)
 # Windows 8-10
 * Just Download [NET 4.7 x64/32bit](https://www.microsoft.com/en-us/download/confirmation.aspx?id=55167) and install it
