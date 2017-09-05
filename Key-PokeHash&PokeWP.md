@@ -2,25 +2,28 @@
 * PokeWP Key Is our product, using your key can access our bot!
 * PokeHash Key is NOT OUR product, using your key can access API POKEMON GO.
 
-# How Add Your Key PokeHash
+# How add your key pokehash?
 * Open https://tool.siakbary.my.id/p/pokewp.html
 * GO KEY -> RELOAD (Click if not show) -> Find key your are using
 * Click Button in "status" column and GO ADD HASH
 * Enter your KEY in "HASH KEY"
 * ADD IT
 
-## Buy Key PokeHash
-* [150 RPM for 3.95€](https://honorbuddy.myshopify.com/cart/28879324818:1?ref=siakbary)
-* [500 RPM for 13.95€](https://honorbuddy.myshopify.com/cart/28879339666:1?ref=siakbary)
-* [1000 RPM for 19.95€](https://honorbuddy.myshopify.com/cart/28879349714:1?ref=siakbary)
+## Buy key PokeHash/HashBuddy
+<ul><li><a href="https://honorbuddy.myshopify.com/cart/28879324818:1?attributes%5BresellerId%5D=99" target="_blank" rel="nofollow noreferrer">150 RPM for 3.95€</a></li>
+<li><a href="https://honorbuddy.myshopify.com/cart/28879339666:1?attributes%5BresellerId%5D=99" target="_blank" rel="nofollow noreferrer">550 RPM for 13.95€</a></li>
+<li><a href="https://honorbuddy.myshopify.com/cart/28879349714:1?attributes%5BresellerId%5D=99" target="_blank" rel="nofollow noreferrer">1200 RPM for 29.95€</a></li>
+<li><a href="https://honorbuddy.myshopify.com/cart/28879412434:1?attributes%5BresellerId%5D=99" target="_blank" rel="nofollow noreferrer">3000 RPM for 79.95€</a></li>
+<li><a href="https://honorbuddy.myshopify.com/cart/28879364946:1?attributes%5BresellerId%5D=99" target="_blank" rel="nofollow noreferrer">7000 RPM for 169.95€</a></li>
+<li><a href="https://honorbuddy.myshopify.com/cart/28879425234:1?attributes%5BresellerId%5D=99" target="_blank" rel="nofollow noreferrer">15000 RPM for 369.95€</a></li></ul>
 
 ## Buy Premium PokeWP
 * not yet available
 
-## why paid PokeWP?
+## Why paid PokeWP?
 By purchasing our premium package you have helped me & free users and get more features and get one key pokehash
 
-## why must paid PokeHash?
+## Why must paid PokeHash?
 main POGO reverse engineers from "Bossland GmbH" company that were taking care cracking API decided to no longer release it for free, and now they run paid hashing service for map scanners & bots and they divided it into packages based on an RPM (Requests per Minute) model, and users now will have to purchase one keys they offer and each lasts for one month, for pokebot you just need to buy basic 150 RPM key for now and you will be able to run full speed 2-3 separate instances max per each 150 RPM key, if you want to run more instances buy another key for other 2-3 accounts or a bigger package.
 
 ## What happens if force updates happen?
