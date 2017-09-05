@@ -26,7 +26,7 @@ main POGO reverse engineers from "Bossland GmbH" company that were taking care c
 ## What happens if force updates happen?
 As usual you get your keys extended with exact amount of days you loose while hashing service has downtime.
 
-More info: https://discord.pogodev.org ( <- please do not ever ask about bots here)
+More info: https://discord.pogodev.org <- please do not ever ask about bots here
 
 ## Calculation
 > MapRequestsPerMinute = 6
