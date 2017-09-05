@@ -1,12 +1,12 @@
 # What difference?
-* PokeWP KEY Is our product, using your key can access our bot
-* PokeHash Key is NOT OUR product, using your key can access API POKEMON
+* PokeWP Key Is our product, using your key can access our bot!
+* PokeHash Key is NOT OUR product, using your key can access API POKEMON GO.
 
 # How Add Your Key PokeHash
 * Open https://tool.siakbary.my.id/p/pokewp.html
-* GO KEY -> RELOAD (Click if not show) -> Find key you are using
+* GO KEY -> RELOAD (Click if not show) -> Find key your are using
 * Click Button in "status" column and GO ADD HASH
-* Enter You KEY in "HASH KEY"
+* Enter your KEY in "HASH KEY"
 * ADD IT
 
 ## Buy Key PokeHash
@@ -14,7 +14,7 @@
 * [500 RPM for 13.95€](https://honorbuddy.myshopify.com/cart/28879339666:1?ref=siakbary)
 * [1000 RPM for 19.95€](https://honorbuddy.myshopify.com/cart/28879349714:1?ref=siakbary)
 
-## Buy Key PokeWP
+## Buy Premium PokeWP
 * not yet available
 
 ## why paid PokeWP?
