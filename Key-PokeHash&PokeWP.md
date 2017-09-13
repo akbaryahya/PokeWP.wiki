@@ -2,9 +2,14 @@
 * PokeWP Key Is our product, using your key can access our bot!
 * PokeHash Key is NOT OUR product, using your key can access API POKEMON GO.
 
+# How to Get PokeWP Key?
+* Open https://tool.siakbary.my.id/p/pokewp.html
+* GO KEY -> BUY KEY -> Order free (key can be extended)
+* Copy key and paste in "Key PokeWP"
+
 # How add your key pokehash?
 * Open https://tool.siakbary.my.id/p/pokewp.html
-* GO KEY -> RELOAD (Click if not show) -> Find key your are using
+* GO KEY -> RELOAD (Click if not show) -> Find key your are using in pokewp
 * Click Button in "status" column and GO ADD HASH
 * Enter your KEY in "HASH KEY"
 * ADD IT
