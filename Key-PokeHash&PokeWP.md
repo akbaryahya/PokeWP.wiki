@@ -4,14 +4,19 @@
 
 # How to Get PokeWP Key?
 * Open https://tool.siakbary.my.id/p/pokewp.html
-* GO KEY -> BUY KEY -> Order free (key can be extended)
+* GO KEY -> BUY KEY -> Order free
 * Copy key and paste in "Key PokeWP"
 
-# How add your key pokehash?
+# How to extend PokeWP Key?
 * Open https://tool.siakbary.my.id/p/pokewp.html
-* GO KEY -> RELOAD (Click if not show) -> Find key your are using in pokewp
+* GO KEY -> RELOAD (Click if not show) -> Find your key -> click column "status"
+* Select VIP menu then click update
+
+# How Add key PokeHash?
+* Open https://tool.siakbary.my.id/p/pokewp.html
+* GO KEY -> RELOAD (Click if not show) -> Find your key
 * Click Button in "status" column and GO ADD HASH
-* Enter your KEY in "HASH KEY"
+* Enter your KEY POKEHASH (NOT POKEWP) in "HASH KEY"
 * ADD IT
 
 ## Buy key PokeHash/HashBuddy
