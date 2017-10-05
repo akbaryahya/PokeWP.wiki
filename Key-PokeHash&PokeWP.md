@@ -26,7 +26,6 @@
 <li><a href="https://honorbuddy.myshopify.com/cart/28879412434:1?attributes%5BresellerId%5D=99" target="_blank" rel="nofollow noreferrer">3000 RPM for 79.95€</a></li>
 <li><a href="https://honorbuddy.myshopify.com/cart/28879364946:1?attributes%5BresellerId%5D=99" target="_blank" rel="nofollow noreferrer">7000 RPM for 169.95€</a></li>
 <li><a href="https://honorbuddy.myshopify.com/cart/28879425234:1?attributes%5BresellerId%5D=99" target="_blank" rel="nofollow noreferrer">15000 RPM for 369.95€</a></li></ul>
-For Indonesian banks, you can try: <a href="https://p-store.net/akun/1664/Key-Pokehash-(150RPM30DAY)">Buy Here</a>
 
 ## Buy Premium PokeWP
 * not yet available
